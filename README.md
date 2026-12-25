@@ -13,7 +13,7 @@
 **Student Expense Tracker** — a group project that helps students track and manage their daily expenses. I contributed to the **backend coding** and **testing the code** to verify features worked correctly.
 
 ## 📜 Certifications
-- **Maven Sillicon Certification** — Digital Design – Hands On, Maven Silicon (Oct 2026)
+- **Maven Silicon Certification** — Digital Design – Hands On, Maven Silicon (Oct 2026)
 - **MATLAB Certification** — Symbolic Math Onramp, MathWorks (Sep 2026)
 
 ## 🎯 Currently
