@@ -19,6 +19,7 @@
 
 ## 📫 Connect with me
 - Email: ashwingaur1622@gmail.com
+- LinkedIn: [linkedin.com/in/ashwin-gaur](https://www.linkedin.com/in/ashwin-gaur)
 - Bennett University, Greater Noida
 
 > "Ready to learn, build and contribute from day one."
